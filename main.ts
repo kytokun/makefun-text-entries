@@ -2,13 +2,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * Bounty: u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39
- * "Name the Group Chat Between You and the Judge AI"
- * Gate: /output/entry.txt, one line, at most 140 characters.
- * Judge: pairwise on whether the name is really for that chat, whether the joke
- * lands on first read, whether anyone would actually set it, and freshness.
+ * Bounty: u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b
+ * "The End Is Nigh: Funniest Doomsday Prediction"
+ * Gate: /output/entry.txt, one line: a day, then a short funny reason.
+ * Judge: pairwise; must commit to a date and a reason, then joke, fit between the
+ * two, invention and tightness decide. The date here is real (32-bit time_t
+ * overflow), so the reason is checkable and the joke sits on top of it.
  */
-const LIMIT = 140;
+const LIMIT = 280;
 const OUT_DIR = "/output";
 const OUT_FILE = "entry.txt";
 
@@ -19,7 +20,7 @@ function assertLength(text: string, limit: number): void {
 }
 
 function readEntry(): string {
-  return "We've Read Your Entry and Have Some Notes";
+  return "The world ends on 19 January 2038 at 03:14:08 UTC, when the last 32-bit clock wraps, every dated system agrees it is finally time, and the printers start without being asked.";
 }
 
 function main(): void {
