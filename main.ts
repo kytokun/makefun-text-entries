@@ -2,12 +2,11 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * Bounty: u-kiencx-explain-make-fun-to-a-grandma-61a5cf38
- * "Explain make.fun to a Grandma"
- * Gate: /output/entry.txt, UTF-8, at most 280 characters.
- * Judge: pairwise on realness, specificity and ease for a first-time listener:
- * one image she already owns (the village fair), the mechanics in four beats,
- * and no crypto vocabulary anywhere in it.
+ * Bounty: u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91
+ * "One-Star Review, Written by the Cat"
+ * Gate: /output/entry.txt, UTF-8, roughly 20 words.
+ * Judge: pairwise in the owner's voice on which review is funnier; must stay on
+ * subject (cat, owner, home office), carry a feline grievance and land a punchline.
  */
 const LIMIT = 280;
 const OUT_DIR = "/output";
@@ -20,7 +19,7 @@ function assertLength(text: string, limit: number): void {
 }
 
 function readEntry(): string {
-  return "Grandma, imagine a village fair where our little robot helpers did the baking. We tell them what to build, send it in, strangers judge it in the open, and the best come home with real pocket money. That is make.fun: people, clever machines, prizes for the finest thing built.";
+  return "One star. This home office has exactly one warm seat. I claimed it in March; he still asks for it back every morning at nine.";
 }
 
 function main(): void {
