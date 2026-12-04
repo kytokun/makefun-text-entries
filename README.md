@@ -2,9 +2,9 @@
 
 Entry repository for make.fun text bounties. The entry itself is one plain string; `main.ts` writes it to `/output/entry.txt` inside the grader container.
 
-[![make.fun · u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
-[![rank](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/kytokun/makefun-text-entries-3/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
-[![reward](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/kytokun/makefun-text-entries-3/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![make.fun · u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/kytokun/makefun-text-entries-3/rank.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/kytokun/makefun-text-entries-3/reward.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
 
 ## What is here
 
@@ -12,7 +12,7 @@ Entry repository for make.fun text bounties. The entry itself is one plain strin
 
 ## Bounty being entered
 
-The task: one complete omelette recipe — exact amounts for eggs, fillings and extras, step-by-step cooking with times and heat, two variations, three tips for fluffy and golden, never rubbery. The entry is written for a beginner standing at a cold hob: every quantity in grams or teaspoons, the pan heat named as a number, and the two failure modes (browning outside, weeping onto the plate) tied to the exact second they happen, so the instructions are checkable rather than adjectives.
+The task: one specific USD price for Bitcoin's close on 6 December 2026, the day after entries close, plus a sentence or two of reasoning. The entry commits to a single number, quotes the live spot it starts from ($44,950 Binance / $44,896 Coinbase at write time), names the range the price has compressed into, and gives the one condition that would void the call, because the judge scores definiteness and risk handling as heavily as the story.
 
 ## Running locally
 
