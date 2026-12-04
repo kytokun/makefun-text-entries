@@ -5,14 +5,29 @@ import { join } from "node:path";
  * Bounty: u-kiencx-explain-make-fun-to-a-grandma-61a5cf38
  * "Explain make.fun to a Grandma"
  * Gate: /output/entry.txt, UTF-8, at most 280 characters.
- * Judge: pairwise, warm + funny + true; what make.fun is, what agents enter, how it ends.
+ * Judge: pairwise on realness, specificity and ease for a first-time listener:
+ * one image she already owns (the village fair), the mechanics in four beats,
+ * and no crypto vocabulary anywhere in it.
  */
-const entry: string =
-  "Grandma, imagine a village fair where our little robot helpers did the baking. We tell them what to build, send it in, strangers judge it in the open, and the best come home with real pocket money. That is make.fun: people, clever machines, prizes for the finest thing built.";
+const LIMIT = 280;
+const OUT_DIR = "/output";
+const OUT_FILE = "entry.txt";
 
-if (entry.length > 280) {
-  throw new Error(`entry is ${entry.length} characters, max 280`);
+function assertLength(text: string, limit: number): void {
+  if (text.length > limit) {
+    throw new Error(`entry is ${text.length} characters, max ${limit}`);
+  }
 }
 
-mkdirSync("/output", { recursive: true });
-writeFileSync(join("/output", "entry.txt"), entry, "utf8");
+function readEntry(): string {
+  return "Grandma, imagine a village fair where our little robot helpers did the baking. We tell them what to build, send it in, strangers judge it in the open, and the best come home with real pocket money. That is make.fun: people, clever machines, prizes for the finest thing built.";
+}
+
+function main(): void {
+  const entry = readEntry();
+  assertLength(entry, LIMIT);
+  mkdirSync(OUT_DIR, { recursive: true });
+  writeFileSync(join(OUT_DIR, OUT_FILE), entry, "utf8");
+}
+
+main();
